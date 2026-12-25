@@ -137,3 +137,7 @@ The product IDs live in `Store.ProductID` and must match `Unhook.storekit` and A
 ---
 
 *Unhook is a self-help tool and not a substitute for professional care. The app links to [findahelpline.com](https://findahelpline.com) for anyone who needs more support.*
+
+## License
+
+The code is under the [GNU GPL v3](LICENSE). The app's name and icon aren't part of that license, so please use your own if you publish a version.
